@@ -2,8 +2,7 @@
 function maxOfTwoNumbers(num1, num2) {
     return num1 > num2 ? num1 : 
            num2 > num1 ? num2 :
-           num1;
-           
+           num1;           
 }
 
 
@@ -12,7 +11,21 @@ function maxOfTwoNumbers(num1, num2) {
 // Iteration 2 | Find the Longest Word
 const words = ["mystery", "brother", "aviator", "crocodile", "pearl", "orchard", "crackpot"];
 
-function findLongestWord() {}
+function findLongestWord(wordsArr) {
+
+    if (wordsArr.length === 0){
+        return null;
+    }
+    let longestWord = "";
+     for (let i = 0 ; i < wordsArr.length; i++) {
+        if (wordsArr[i].length > longestWord.length) {
+            longestWord = wordsArr[i];
+        }
+    }
+    return longestWord; 
+
+
+}
 
 
 
