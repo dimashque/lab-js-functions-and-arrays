@@ -82,11 +82,9 @@ function doesWordExist(wordsArr , searchWord) {
         if (word === searchWord) {
             found = true;
            
-        }
-        
+        }        
     });
 
      return found ;
-
 }
 
