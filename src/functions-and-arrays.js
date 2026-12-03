@@ -6,8 +6,6 @@ function maxOfTwoNumbers(num1, num2) {
 }
 
 
-
-
 // Iteration 2 | Find the Longest Word
 const words = ["mystery", "brother", "aviator", "crocodile", "pearl", "orchard", "crackpot"];
 
@@ -74,4 +72,21 @@ function averageNumbers(numbersArr) {
 // Iteration 5 | Find Elements
 const words2 = ["machine", "subset", "trouble", "starting", "matter", "eating", "truth", "disobedience"];
 
-function doesWordExist() {}
+function doesWordExist(wordsArr , searchWord) {
+
+    if (wordsArr.length === 0){
+        return null;
+    }
+    let found = false;
+    wordsArr.find(word => {
+        if (word === searchWord) {
+            found = true;
+           
+        }
+        
+    });
+
+     return found ;
+
+}
+
