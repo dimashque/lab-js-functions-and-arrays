@@ -54,6 +54,16 @@ const numbers2 = [2, 6, 9, 10, 7, 4, 1, 9];
 
 function averageNumbers(numbersArr) {
 
+    
+    if (numbersArr.length === 0){
+        return 0;
+    }
+     let sum = 0;
+    for (let i = 0 ; i < numbersArr.length; i++) {
+        sum += numbersArr[i];
+    }
+
+    return sum / numbersArr.length
   
 
 }
