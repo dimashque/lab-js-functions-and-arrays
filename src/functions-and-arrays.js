@@ -33,7 +33,18 @@ function findLongestWord(wordsArr) {
 // Iteration 3 | Sum Numbers
 const numbers = [6, 12, 1, 18, 13, 16, 2, 1, 8, 10];
 
-function sumNumbers() {}
+function sumNumbers(numbersArr) {
+
+    if (numbersArr.length === 0){
+        return 0;
+    }
+    let sum = 0;
+    for (let i = 0 ; i < numbersArr.length; i++) {
+        sum += numbersArr[i];
+    }
+    return sum 
+
+}
 
 
 
@@ -41,7 +52,11 @@ function sumNumbers() {}
 // Iteration 4 | Numbers Average
 const numbers2 = [2, 6, 9, 10, 7, 4, 1, 9];
 
-function averageNumbers() {}
+function averageNumbers(numbersArr) {
+
+  
+
+}
 
 
 
